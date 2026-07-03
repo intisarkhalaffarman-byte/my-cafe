@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ARLO | Original Juices</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Roboto, system-ui, sans-serif; }
+        body { background: #fcf8f3; padding: 24px 20px 0; min-height: 100vh; display: flex; flex-direction: column; }
+        .page-container { max-width: 1100px; margin: 0 auto; width: 100%; flex: 1; }
+        .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; padding-bottom: 20px; border-bottom: 2px solid #ede6dc; margin-bottom: 32px; }
+        .top-bar .logo-small { font-size: 2.2rem; font-weight: 700; color: #1e1610; }
+        .top-bar .logo-small span { color: #b3927a; }
+        .back-home { background: #1e1610; color: #f0e4d5; text-decoration: none; padding: 10px 24px; border-radius: 40px; font-weight: 500; transition: 0.2s; }
+        .back-home:hover { background: #3d2e22; }
+        .page-title { font-size: 2.5rem; font-weight: 600; color: #1e1610; border-left: 6px solid #b3927a; padding-left: 20px; margin-bottom: 36px; }
+        .menu-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 30px 24px; margin-bottom: 50px; }
+        .menu-card { background: #ffffff; border-radius: 24px; padding: 18px 16px 20px; box-shadow: 0 6px 24px rgba(0,0,0,0.04); border: 1px solid #ede6dc; transition: 0.25s ease; text-align: center; display: flex; flex-direction: column; }
+        .menu-card:hover { transform: translateY(-6px); box-shadow: 0 14px 36px rgba(0,0,0,0.07); border-color: #d4c0ae; }
+        .menu-card img { width: 100%; height: 170px; object-fit: cover; border-radius: 16px; background: #e8ddd2; margin-bottom: 14px; }
+        .menu-card h3 { font-size: 1.2rem; font-weight: 600; color: #1e1610; }
+        .menu-card .price { font-size: 1.3rem; font-weight: 600; color: #b3927a; margin-top: 6px; }
+        .menu-card .desc { font-size: 0.85rem; color: #6f5d4b; margin-top: 4px; }
+        .contact-footer { background: #1e1610; color: #f0e4d5; padding: 40px 24px 30px; border-radius: 40px 40px 0 0; text-align: center; margin-top: 30px; }
+        .contact-footer .footer-logo { font-size: 2.8rem; font-weight: 700; }
+        .contact-footer .footer-logo span { color: #b3927a; }
+        .contact-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px 32px; margin: 16px 0 8px; font-size: 1rem; }
+        .contact-links a { color: #f0e4d5; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 30px; background: rgba(255,255,255,0.05); transition: 0.2s; }
+        .contact-links a:hover { background: rgba(255,255,255,0.13); }
+        .contact-links .icon { font-size: 1.4rem; }
+        .contact-copy { font-size: 0.85rem; color: #8a7a6a; margin-top: 14px; }
+        @media (max-width: 550px) { .top-bar { flex-direction: column; align-items: flex-start; } .page-title { font-size: 1.8rem; } .menu-grid { grid-template-columns: 1fr 1fr; gap: 14px; } .menu-card img { height: 130px; } }
+        @media (max-width: 400px) { .menu-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <div class="page-container">
+        <div class="top-bar">
+            <div class="logo-small">☕ <span>ARLO</span></div>
+            <a href="index.html" class="back-home">← Back to Menu</a>
+        </div>
+        <h1 class="page-title">🍊 Original Juices</h1>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="https://placehold.co/400x300/e8ddd2/5a4a3a?text=Fresh+Orange" alt="Fresh Orange" />
+                <h3>Fresh Orange</h3>
+                <div class="price">$5.50</div>
+                <div class="desc">squeezed daily, no sugar</div>
+            </div>
+            <div class="menu-card">
+                <img src="https://placehold.co/400x300/e8ddd2/5a4a3a?text=Carrot+Ginger" alt="Carrot & Ginger" />
+                <h3>Carrot & Ginger</h3>
+                <div class="price">$6.00</div>
+                <div class="desc">with a zesty kick</div>
+            </div>
+            <div class="menu-card">
+                <img src="https://placehold.co/400x300/e8ddd2/5a4a3a?text=Green+Detox" alt="Green Detox" />
+                <h3>Green Detox</h3>
+                <div class="price">$6.50</div>
+                <div class="desc">kale, apple, celery, lemon</div>
+            </div>
+            <div class="menu-card">
+                <img src="https://placehold.co/400x300/e8ddd2/5a4a3a?text=Watermelon" alt="Watermelon" />
+                <h3>Watermelon Cooler</h3>
+                <div class="price">$5.50</div>
+                <div class="desc">fresh watermelon & mint</div>
+            </div>
+            <div class="menu-card">
+                <img src="https://placehold.co/400x300/e8ddd2/5a4a3a?text=Pineapple" alt="Pineapple" />
+                <h3>Pineapple Paradise</h3>
+                <div class="price">$6.00</div>
+                <div class="desc">pineapple & coconut water</div>
+            </div>
+        </div>
+        <div class="contact-footer">
+            <div class="footer-logo">☕ <span>ARLO</span></div>
+            <div class="contact-links">
+                <a href="https://instagram.com" target="_blank"><span class="icon">📸</span> @arlo.cafe</a>
+                <a href="https://wa.me/971501234567" target="_blank"><span class="icon">📱</span> +971 50 123 4567</a>
+                <a href="#"><span class="icon">📍</span> 123 Palm St, Dubai</a>
+            </div>
+            <div class="contact-copy">✦ open daily 7am – 12am ✦</div>
+        </div>
+    </div>
+</body>
+</html>

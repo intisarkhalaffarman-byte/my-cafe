@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ARLO Cafe | Home</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+        }
+
+        body {
+            background: #fcf8f3;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 30px 20px;
+        }
+
+        .home-container {
+            max-width: 900px;
+            width: 100%;
+            text-align: center;
+        }
+
+        /* LOGO */
+        .logo {
+            font-size: 5rem;
+            font-weight: 700;
+            color: #1e1610;
+            letter-spacing: -2px;
+            line-height: 1;
+        }
+
+        .logo span {
+            color: #b3927a;
+        }
+
+        .subhead {
+            font-size: 1.2rem;
+            color: #5a4a3a;
+            letter-spacing: 8px;
+            text-transform: uppercase;
+            margin-top: 8px;
+        }
+
+        .tagline {
+            font-size: 1rem;
+            color: #7a6a5a;
+            font-style: italic;
+            margin: 12px 0 40px;
+        }
+
+        /* MENU GRID */
+        .menu-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .menu-links a {
+            background: #ffffff;
+            padding: 22px 14px;
+            border-radius: 20px;
+            text-decoration: none;
+            color: #1e1610;
+            font-weight: 600;
+            font-size: 1.1rem;
+            border: 2px solid #ede6dc;
+            transition: 0.25s ease;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .menu-links a:hover {
+            transform: translateY(-6px);
+            border-color: #b3927a;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.07);
+            background: #fcf8f3;
+        }
+
+        .menu-links a .icon {
+            font-size: 1.6rem;
+        }
+
+        /* CONTACT (bottom) */
+        .contact-footer {
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 2px dashed #e6ddd0;
+            width: 100%;
+        }
+
+        .contact-footer .footer-logo {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #1e1610;
+        }
+
+        .contact-footer .footer-logo span {
+            color: #b3927a;
+        }
+
+        .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px 36px;
+            margin: 18px 0 10px;
+            font-size: 1rem;
+        }
+
+        .contact-links a {
+            color: #1e1610;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 12px;
+            border-radius: 30px;
+            transition: 0.2s;
+        }
+
+        .contact-links a:hover {
+            background: #ede6dc;
+        }
+
+        .contact-links .icon {
+            font-size: 1.4rem;
+        }
+
+        .contact-copy {
+            font-size: 0.85rem;
+            color: #8a7a6a;
+            margin-top: 14px;
+        }
+
+        @media (max-width: 550px) {
+            .logo { font-size: 3.5rem; }
+            .menu-links { grid-template-columns: 1fr 1fr; gap: 12px; }
+            .menu-links a { font-size: 0.9rem; padding: 16px 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="home-container">
+
+        <!-- LOGO + NAME -->
+        <div class="logo">☕ <span>ARLO</span></div>
+        <div class="subhead">Cafe · Bar · Lounge</div>
+        <div class="tagline">— where flavor meets comfort —</div>
+
+        <!-- MENU CATEGORIES (links to separate pages) -->
+        <div class="menu-links">
+            <a href="hot-drinks.html"><span class="icon">☕</span> Hot Drinks</a>
+            <a href="juices.html"><span class="icon">🍊</span> Juices</a>
+            <a href="smoothies.html"><span class="icon">🥤</span> Smoothies</a>
+            <a href="ice-coffee.html"><span class="icon">🧊</span> Ice Coffee</a>
+            <a href="milkshake.html"><span class="icon">🥛</span> Milkshake</a>
+            <a href="mohito.html"><span class="icon">🍹</span> Mohito</a>
+            <a href="sweets.html"><span class="icon">🍰</span> Sweets</a>
+            <a href="mexican.html"><span class="icon">🌮</span> Mexican</a>
+            <a href="hookahs.html"><span class="icon">💨</span> Hookahs</a>
+        </div>
+
+        <!-- CONTACT (at bottom of home page) -->
+        <div class="contact-footer">
+            <div class="footer-logo">☕ <span>ARLO</span></div>
+            <div class="contact-links">
+                <a href="https://instagram.com" target="_blank">
+                    <span class="icon">📸</span> @arlo.cafe
+                </a>
+                <a href="https://wa.me/971501234567" target="_blank">
+                    <span class="icon">📱</span> +971 50 123 4567
+                </a>
+                <a href="#">
+                    <span class="icon">📍</span> 123 Palm St, Dubai
+                </a>
+            </div>
+            <div class="contact-copy">
+                ✦ open daily 7am – 12am ✦
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
